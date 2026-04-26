@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# Data files (optional - include if large)
+*.csv
+
+# Power BI file (optional if large)
+*.pbix
+
+# Outputs
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
